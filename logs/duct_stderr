@@ -1,0 +1,115 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-16 02:41:48,197 [    INFO] Validating 83 files
+2026-12-16 02:41:57,818 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:41:57,949 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:41:57,996 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:41:58,035 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:41:58,383 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:41:58,470 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:41:58,503 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:41:58,631 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:42:02,546 [    INFO] [1/83] sub-004720PP070-P17-V2-12-freq-opto/sub-004720PP070-P17-V2-12-freq-opto_ses-20230831T004720_image.nwb: 1 issue
+2026-12-16 02:42:05,882 [    INFO] [2/83] sub-201912PP071-P15-Cell2-soma-10ms+EC-30V-interval--100-ms/sub-201912PP071-P15-Cell2-soma-10ms+EC-30V-interval--100-ms_ses-20230206T201912_image.nwb: 1 issue
+2026-12-16 02:42:08,321 [    INFO] [3/83] sub-200953PP071-P15-Cell2-soma-10ms+EC-30V-interval-+30-ms/sub-200953PP071-P15-Cell2-soma-10ms+EC-30V-interval-+30-ms_ses-20230206T200953_image.nwb: 1 issue
+2026-12-16 02:42:15,711 [    INFO] [4/83] sub-194538PP071-P15-Cell2-soma-30ms+EC-30V-interval--100ms/sub-194538PP071-P15-Cell2-soma-30ms+EC-30V-interval--100ms_ses-20230206T194538_image.nwb: 1 issue
+2026-12-16 02:42:16,547 [    INFO] [5/83] sub-152954PP070-P28-Cell1-soma-step-ramp-BaCl2-150uM/sub-152954PP070-P28-Cell1-soma-step-ramp-BaCl2-150uM_ses-20231105T152954_image.nwb: 1 issue
+2026-12-16 02:42:17,435 [    INFO] [6/83] sub-145100PP070-P28-Cell1-soma-step-ramp-baseline/sub-145100PP070-P28-Cell1-soma-step-ramp-baseline_ses-20231105T145100_image.nwb: 1 issue
+2026-12-16 02:42:17,492 [    INFO] [7/83] sub-174015PP070-P16-Cell1-soma-3sec-cons+EFS-3V/sub-174015PP070-P16-Cell1-soma-3sec-cons+EFS-3V_ses-20230731T174015_image.nwb: 1 issue
+2026-12-16 02:42:18,635 [    INFO] [8/83] sub-181900PP070-P20-Cell3-soma-ramp-2sec-again/sub-181900PP070-P20-Cell3-soma-ramp-2sec-again_ses-20220814T181900_image.nwb: 1 issue
+2026-12-16 02:42:18,688 [    INFO] [9/83] sub-185419PP070-P20-Cell3-TTX500nM-soma-ramp-2sec/sub-185419PP070-P20-Cell3-TTX500nM-soma-ramp-2sec_ses-20220814T185419_image.nwb: 1 issue
+2026-12-16 02:42:21,413 [    INFO] [10/83] sub-153924PP070-P27-Cell1-soma-step-5ms/sub-153924PP070-P27-Cell1-soma-step-5ms_ses-20221119T153924_image.nwb: 1 issue
+2026-12-16 02:42:23,331 [    INFO] [11/83] sub-130550PP070-P24-Cell1-WF-ramp-repeat-baseline/sub-130550PP070-P24-Cell1-WF-ramp-repeat-baseline_ses-20231101T130550_image.nwb: 1 issue
+2026-12-16 02:42:27,360 [    INFO] [12/83] sub-162842PP070-P16-Cell1-soma-30ms+EC-10V/sub-162842PP070-P16-Cell1-soma-30ms+EC-10V_ses-20230220T162842_image.nwb: 1 issue
+2026-12-16 02:42:28,247 [    INFO] [13/83] sub-215424PP070-P17-Cell1-EFS-40V+488-soma-30ms-0ms/sub-215424PP070-P17-Cell1-EFS-40V+488-soma-30ms-0ms_ses-20230425T215424_image.nwb: 1 issue
+2026-12-16 02:42:30,813 [    INFO] [14/83] sub-153417PP070-P16-Cell2-soma-30ms+EC-12V/sub-153417PP070-P16-Cell2-soma-30ms+EC-12V_ses-20230226T153417_obj-dz8fj6_image.nwb: 1 issue
+2026-12-16 02:42:30,820 [    INFO] [15/83] sub-173841PP070-P16-Cell1-soma-3sec-ramp+EFS-3V/sub-173841PP070-P16-Cell1-soma-3sec-ramp+EFS-3V_ses-20230731T173841_image.nwb: 1 issue
+2026-12-16 02:42:31,054 [    INFO] [16/83] sub-153417PP070-P16-Cell2-soma-30ms+EC-12V/sub-153417PP070-P16-Cell2-soma-30ms+EC-12V_ses-20230226T153417_obj-1lss5mv_image.nwb: 1 issue
+2026-12-16 02:42:31,555 [    INFO] [17/83] sub-204403PP071-P15-Cell2-soma-30ms+EC-35V/sub-204403PP071-P15-Cell2-soma-30ms+EC-35V_ses-20230206T204403_obj-9202xj_image.nwb: 1 issue
+2026-12-16 02:42:33,348 [    INFO] [18/83] sub-204403PP071-P15-Cell2-soma-30ms+EC-35V/sub-204403PP071-P15-Cell2-soma-30ms+EC-35V_ses-20230206T204403_obj-hymyhq_image.nwb: 1 issue
+2026-12-16 02:42:34,427 [    INFO] [19/83] sub-132253PP070-P19-cell8-dmd-yaxis/sub-132253PP070-P19-cell8-dmd-yaxis_ses-20231003T132253_image.nwb: OK
+2026-12-16 02:42:36,742 [    INFO] [20/83] sub-230744PP070-P16-Cell4-soma-30ms+EC-7V/sub-230744PP070-P16-Cell4-soma-30ms+EC-7V_ses-20230220T230744_image.nwb: 1 issue
+2026-12-16 02:42:40,541 [    INFO] [21/83] sub-201133PP071-P15-Cell2-soma-10ms+EC-30V-interval-+100-ms/sub-201133PP071-P15-Cell2-soma-10ms+EC-30V-interval-+100-ms_ses-20230206T201133_image.nwb: 1 issue
+2026-12-16 02:42:41,030 [    INFO] [22/83] sub-152756PP070-P16-Cell2-soma-30ms+EC-12V/sub-152756PP070-P16-Cell2-soma-30ms+EC-12V_ses-20230226T152756_image.nwb: 1 issue
+2026-12-16 02:42:42,245 [    INFO] [23/83] sub-152103PP071-P17-Cell1-EC-5V+soma-488-20ms-AP5-50uM/sub-152103PP071-P17-Cell1-EC-5V+soma-488-20ms-AP5-50uM_ses-20230111T152103_image.nwb: 1 issue
+2026-12-16 02:42:44,321 [    INFO] [24/83] sub-001459PP070-P23-CA1-Cell4-blue-alone/sub-001459PP070-P23-CA1-Cell4-blue-alone_ses-20220510T001459_image.nwb: 1 issue
+2026-12-16 02:42:45,244 [    INFO] [25/83] sub-163225PP070-P10-Cell2-soma-488-shift-yaxis/sub-163225PP070-P10-Cell2-soma-488-shift-yaxis_ses-20230905T163225_image.nwb: 1 issue
+2026-12-16 02:42:46,482 [    INFO] [26/83] sub-134424PP071-P17-Cell1-EC-5V+soma-488-20ms/sub-134424PP071-P17-Cell1-EC-5V+soma-488-20ms_ses-20230111T134424_image.nwb: 1 issue
+2026-12-16 02:42:47,545 [    INFO] [27/83] sub-165407PP071-P17-Cell2-EC-20V+soma-488-30ms-0ms-interval/sub-165407PP071-P17-Cell2-EC-20V+soma-488-30ms-0ms-interval_ses-20230111T165407_image.nwb: 1 issue
+2026-12-16 02:42:52,886 [    INFO] [28/83] sub-150945PP070-P19-V2-14-freq-opto-2kHz-594-inc/sub-150945PP070-P19-V2-14-freq-opto-2kHz-594-inc_ses-20230902T150945_image.nwb: 1 issue
+2026-12-16 02:42:52,898 [    INFO] [29/83] sub-004921PP070-P17-V2-12-freq-opto-2kHz-594-inc/sub-004921PP070-P17-V2-12-freq-opto-2kHz-594-inc_ses-20230831T004921_image.nwb: 1 issue
+2026-12-16 02:42:57,930 [    INFO] [30/83] sub-215422PP070-P16-Cell1-opto-freq-ctx-2kHz/sub-215422PP070-P16-Cell1-opto-freq-ctx-2kHz_ses-20230918T215422_image.nwb: 1 issue
+2026-12-16 02:43:00,257 [    INFO] [31/83] sub-192452PP070-P25-Cell1-patch-freq/sub-192452PP070-P25-Cell1-patch-freq_ses-20220714T192452_image.nwb: 1 issue
+2026-12-16 02:43:07,368 [    INFO] [32/83] sub-154649PP070-P28-Cell1-soma-step-ramp-BaCl2-150uM+NiCl2-500uM/sub-154649PP070-P28-Cell1-soma-step-ramp-BaCl2-150uM+NiCl2-500uM_ses-20231105T154649_image.nwb: 1 issue
+2026-12-16 02:43:08,203 [    INFO] [33/83] sub-144133PP070-P20-Cell2-soma-step-ramp/sub-144133PP070-P20-Cell2-soma-step-ramp_ses-20231028T144133_image.nwb: 1 issue
+2026-12-16 02:43:09,238 [    INFO] [34/83] sub-175751PP070-P25-Cell1-opto-D2/sub-175751PP070-P25-Cell1-opto-D2_ses-20220714T175751_image.nwb: 1 issue
+2026-12-16 02:43:09,678 [    INFO] [35/83] sub-183952PP070-P23-Cell1-soma-step-30ms-temp-off/sub-183952PP070-P23-Cell1-soma-step-30ms-temp-off_ses-20231114T183952_image.nwb: 1 issue
+2026-12-16 02:43:10,689 [    INFO] [36/83] sub-084032PP071-P26-Cell1-soma-step-20ms-2p0-5Hz/sub-084032PP071-P26-Cell1-soma-step-20ms-2p0-5Hz_ses-20221217T084032_image.nwb: 1 issue
+2026-12-16 02:43:13,132 [    INFO] [37/83] sub-002415PP070-P23-CA1-Cell4-blue-alone-dendrite2/sub-002415PP070-P23-CA1-Cell4-blue-alone-dendrite2_ses-20220510T002415_image.nwb: 1 issue
+2026-12-16 02:43:16,176 [    INFO] [38/83] sub-212620PP070-P20-Cell4-freq-opto-2kHz/sub-212620PP070-P20-Cell4-freq-opto-2kHz_ses-20230903T212620_image.nwb: 1 issue
+2026-12-16 02:43:17,211 [    INFO] [39/83] sub-232204PP070-P17-V2-10-opto-ramp-step/sub-232204PP070-P17-V2-10-opto-ramp-step_ses-20230831T232204_image.nwb: 1 issue
+2026-12-16 02:43:17,476 [    INFO] [40/83] sub-212457PP070-P20-Cell4-freq-opto/sub-212457PP070-P20-Cell4-freq-opto_ses-20230903T212457_image.nwb: 1 issue
+2026-12-16 02:43:18,264 [    INFO] [41/83] sub-205240PP070-P20-Cel3-freq-opto/sub-205240PP070-P20-Cel3-freq-opto_ses-20230903T205240_image.nwb: 1 issue
+2026-12-16 02:43:20,542 [    INFO] [42/83] sub-233448PP070-P16-Cell4-soma-30ms+EC-5V-NiCl2-100uM/sub-233448PP070-P16-Cell4-soma-30ms+EC-5V-NiCl2-100uM_ses-20230220T233448_image.nwb: 1 issue
+2026-12-16 02:43:26,754 [    INFO] [43/83] sub-002658PP070-P17-Cell2-soma-30ms+EFS-40V-0-ms/sub-002658PP070-P17-Cell2-soma-30ms+EFS-40V-0-ms_ses-20230425T002658_image.nwb: 1 issue
+2026-12-16 02:43:30,034 [    INFO] [44/83] sub-123242PP070-P22-Cell2-soma-step-30ms-1p3/sub-123242PP070-P22-Cell2-soma-step-30ms-1p3_ses-20231113T123242_image.nwb: 1 issue
+2026-12-16 02:43:32,249 [    INFO] [45/83] sub-141936PP070-P28-Cell1-soma-step-ramp/sub-141936PP070-P28-Cell1-soma-step-ramp_ses-20231105T141936_image.nwb: 1 issue
+2026-12-16 02:43:33,416 [    INFO] [46/83] sub-230713PP071-cre-30x-P17-Cell1-D3/sub-230713PP071-cre-30x-P17-Cell1-D3_ses-20220623T230713_image.nwb: 1 issue
+2026-12-16 02:43:35,200 [    INFO] [47/83] sub-000820PP070-P17-V2-11-freq-opto-2khz/sub-000820PP070-P17-V2-11-freq-opto-2khz_ses-20230831T000820_image.nwb: 1 issue
+2026-12-16 02:43:37,136 [    INFO] [48/83] sub-231405PP071-cre-30x-P17-Cell1-D4+soma/sub-231405PP071-cre-30x-P17-Cell1-D4+soma_ses-20220623T231405_image.nwb: 1 issue
+2026-12-16 02:43:37,138 [    INFO] [49/83] sub-125334PP070-P22-Cell2-soma-step-30ms-1p3-temp-off/sub-125334PP070-P22-Cell2-soma-step-30ms-1p3-temp-off_ses-20231113T125334_image.nwb: 1 issue
+2026-12-16 02:43:39,339 [    INFO] [50/83] sub-195743PP071-P15-Cell2-soma-30ms+EC-30V-interval-+30ms/sub-195743PP071-P15-Cell2-soma-30ms+EC-30V-interval-+30ms_ses-20230206T195743_image.nwb: 1 issue
+2026-12-16 02:43:50,243 [    INFO] [51/83] sub-180146PP070-P25-Cell1-opto-D3/sub-180146PP070-P25-Cell1-opto-D3_ses-20220714T180146_image.nwb: 1 issue
+2026-12-16 02:43:51,966 [    INFO] [52/83] sub-230952PP071-cre-30x-P17-Cell1-D4/sub-230952PP071-cre-30x-P17-Cell1-D4_ses-20220623T230952_image.nwb: 1 issue
+2026-12-16 02:43:52,805 [    INFO] [53/83] sub-153609PP070-P27-Cell1-soma-step-20ms/sub-153609PP070-P27-Cell1-soma-step-20ms_ses-20221119T153609_image.nwb: 1 issue
+2026-12-16 02:43:54,151 [    INFO] [54/83] sub-145801PP070-P28-Cell1-soma-step-30ms-baseline/sub-145801PP070-P28-Cell1-soma-step-30ms-baseline_ses-20231105T145801_image.nwb: 1 issue
+2026-12-16 02:43:56,185 [    INFO] [55/83] sub-183639PP070-P10-Cell5-soma-488-Ctx/sub-183639PP070-P10-Cell5-soma-488-Ctx_ses-20230905T183639_image.nwb: 2 issues
+2026-12-16 02:43:57,522 [    INFO] [56/83] sub-231620PP071-cre-30x-P17-Cell1-soma/sub-231620PP071-cre-30x-P17-Cell1-soma_ses-20220623T231620_image.nwb: 1 issue
+2026-12-16 02:43:57,575 [    INFO] [57/83] sub-134251PP070-P24-Cell1-WF-ramp-repeat-NiCl-500uM/sub-134251PP070-P24-Cell1-WF-ramp-repeat-NiCl-500uM_ses-20231101T134251_image.nwb: 1 issue
+2026-12-16 02:43:58,024 [    INFO] [58/83] sub-142407PP070-P19-Cell1-soma-step-30ms/sub-142407PP070-P19-Cell1-soma-step-30ms_ses-20231027T142407_image.nwb: 1 issue
+2026-12-16 02:43:59,013 [    INFO] [59/83] sub-205908PP070-P20-Cel3-freq-opto-2khz/sub-205908PP070-P20-Cel3-freq-opto-2khz_ses-20230903T205908_image.nwb: 1 issue
+2026-12-16 02:44:02,477 [    INFO] [60/83] sub-160204PP070-P15-Cell1-soma-30ms+EC-6V/sub-160204PP070-P15-Cell1-soma-30ms+EC-6V_ses-20230225T160204_image.nwb: 1 issue
+2026-12-16 02:44:03,093 [    INFO] [61/83] sub-233122PP070-P17-V2-10-opto-ramp-step-2kHz/sub-233122PP070-P17-V2-10-opto-ramp-step-2kHz_ses-20230831T233122_image.nwb: 1 issue
+2026-12-16 02:44:03,542 [    INFO] [62/83] sub-215254PP070-P16-Cell1-opto-freq-ctx/sub-215254PP070-P16-Cell1-opto-freq-ctx_ses-20230918T215254_image.nwb: 1 issue
+2026-12-16 02:44:04,728 [    INFO] [63/83] sub-000919PP070-P17-V2-11-freq-opto/sub-000919PP070-P17-V2-11-freq-opto_ses-20230831T000919_image.nwb: 1 issue
+2026-12-16 02:44:12,908 [    INFO] [64/83] sub-144213PP070-P19-Cell1-soma-step-30ms-NiCl-100uM/sub-144213PP070-P19-Cell1-soma-step-30ms-NiCl-100uM_ses-20231027T144213_image.nwb: 1 issue
+2026-12-16 02:44:17,742 [    INFO] [65/83] sub-153738PP070-P27-Cell1-soma-step-10ms/sub-153738PP070-P27-Cell1-soma-step-10ms_ses-20221119T153738_image.nwb: 1 issue
+2026-12-16 02:44:18,462 [    INFO] [66/83] sub-150422PP070-P19-Cell1-soma-step-30ms-NiCl-500uM/sub-150422PP070-P19-Cell1-soma-step-30ms-NiCl-500uM_ses-20231027T150422_image.nwb: 1 issue
+2026-12-16 02:44:20,179 [    INFO] [67/83] sub-174900PP070-P25-Cell1-opto-WF/sub-174900PP070-P25-Cell1-opto-WF_ses-20220714T174900_image.nwb: 1 issue
+2026-12-16 02:44:22,562 [    INFO] [68/83] sub-195518PP071-P15-Cell2-soma-30ms+EC-30V-interval-+100ms/sub-195518PP071-P15-Cell2-soma-30ms+EC-30V-interval-+100ms_ses-20230206T195518_image.nwb: 1 issue
+2026-12-16 02:44:26,576 [    INFO] [69/83] sub-232334PP070-P16-Cell4-soma-30ms+EC-5V/sub-232334PP070-P16-Cell4-soma-30ms+EC-5V_ses-20230220T232334_image.nwb: 1 issue
+2026-12-16 02:44:26,887 [    INFO] [70/83] sub-150706PP070-P19-V2-14-freq-opto/sub-150706PP070-P19-V2-14-freq-opto_ses-20230902T150706_image.nwb: 1 issue
+2026-12-16 02:44:27,539 [    INFO] [71/83] sub-194824PP071-P15-Cell2-soma-30ms+EC-30V-interval--30ms/sub-194824PP071-P15-Cell2-soma-30ms+EC-30V-interval--30ms_ses-20230206T194824_image.nwb: 1 issue
+2026-12-16 02:44:27,991 [    INFO] [72/83] sub-211716PP071-P15-Cell2-soma-30ms+EC-35V-TTX(20nM)/sub-211716PP071-P15-Cell2-soma-30ms+EC-35V-TTX(20nM)_ses-20230206T211716_image.nwb: 1 issue
+2026-12-16 02:44:33,601 [    INFO] [73/83] sub-181648PP070-P23-Cell1-soma-step-30ms/sub-181648PP070-P23-Cell1-soma-step-30ms_ses-20231114T181648_image.nwb: 1 issue
+2026-12-16 02:44:35,854 [    INFO] [74/83] sub-174622PP070-P16-Cell3-soma-30ms+EC-20V/sub-174622PP070-P16-Cell3-soma-30ms+EC-20V_ses-20230226T174622_image.nwb: 1 issue
+2026-12-16 02:44:37,292 [    INFO] [75/83] sub-230335PP071-cre-30x-P17-Cell1-D2/sub-230335PP071-cre-30x-P17-Cell1-D2_ses-20220623T230335_image.nwb: 1 issue
+2026-12-16 02:44:38,974 [    INFO] [76/83] sub-171335PP071-P16-Cell3-soma-step-20ms-2p0-repeat/sub-171335PP071-P16-Cell3-soma-step-20ms-2p0-repeat_ses-20221207T171335_image.nwb: 1 issue
+2026-12-16 02:44:42,551 [    INFO] [77/83] sub-152100PP070-P28-Cell1-soma-step-30ms-BaCl2-150uM/sub-152100PP070-P28-Cell1-soma-step-30ms-BaCl2-150uM_ses-20231105T152100_image.nwb: 1 issue
+2026-12-16 02:44:47,431 [    INFO] [78/83] sub-202041PP071-P15-Cell2-soma-10ms+EC-30V-interval--30-ms/sub-202041PP071-P15-Cell2-soma-10ms+EC-30V-interval--30-ms_ses-20230206T202041_image.nwb: 1 issue
+2026-12-16 02:44:48,242 [    INFO] [79/83] sub-170657PP071-P16-Cell1-soma-30ms+EC-15V-reposition3-dist/sub-170657PP071-P16-Cell1-soma-30ms+EC-15V-reposition3-dist_ses-20230207T170657_image.nwb: 1 issue
+2026-12-16 02:44:53,981 [    INFO] [80/83] sub-181403PP071-P16-Cell3-soma-step-20ms-2p0-TTX20nM+4AP5mM/sub-181403PP071-P16-Cell3-soma-step-20ms-2p0-TTX20nM+4AP5mM_ses-20221207T181403_image.nwb: 1 issue
+2026-12-16 02:44:54,197 [    INFO] [81/83] sub-230014PP071-cre-30x-P17-Cell1-D1/sub-230014PP071-cre-30x-P17-Cell1-D1_ses-20220623T230014_image.nwb: 1 issue
+2026-12-16 02:44:55,544 [    INFO] [82/83] sub-184232PP070-P20-Cell3-TTX100nM-soma-ramp-2sec/sub-184232PP070-P20-Cell3-TTX100nM-soma-ramp-2sec_ses-20220814T184232_image.nwb: 1 issue
+2026-12-16 02:45:00,900 [    INFO] [83/83] sub-090755PP071-P26-Cell1-soma-TTX(20nM)-step-20ms-2p0-5Hz/sub-090755PP071-P26-Cell1-soma-TTX(20nM)-step-20ms-2p0-5Hz_ses-20221217T090755_image.nwb: 1 issue
+2026-12-16 02:45:02,048 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 166
+By severity:
+  WARNING: 83
+  INFO: 83
+By validator:
+  dandi: 83
+  nwbinspector: 83
+By standard:
+  DANDI-LAYOUT: 83
+  N/A: 83
+2026-12-16 02:45:02,049 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.41.46Z-4069.log
+2026-12-16 02:45:02,662 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.45.02Z-23796.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
